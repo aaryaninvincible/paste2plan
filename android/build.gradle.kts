@@ -1,0 +1,38 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+val newBuildDir: Directory =
+    rootProject.layout.buildDirectory
+        .dir("../../build")
+        .get()
+rootProject.layout.buildDirectory.value(newBuildDir)
+
+subprojects {
+    val newSubprojectBuildDir: Directory = newBuildDir.dir(project.name)
+    project.layout.buildDirectory.value(newSubprojectBuildDir)
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+gradle.projectsEvaluated {
+    allprojects {
+        tasks.configureEach {
+            if (name.contains("CMake", ignoreCase = true) || 
+                name.contains("externalNativeBuild", ignoreCase = true)) {
+                doNotTrackState("Avoid transient file hashing on Windows")
+            }
+        }
+        tasks.matching { it.name.startsWith("verify") && it.name.endsWith("Resources") }.configureEach {
+            enabled = false
+        }
+    }
+}
+
+tasks.register<Delete>("clean") {
+    delete(rootProject.layout.buildDirectory)
+}

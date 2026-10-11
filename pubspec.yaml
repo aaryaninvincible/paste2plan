@@ -1,0 +1,69 @@
+name: paste2plan
+description: "Paste2Plan - Paste any text schedule and convert it into alarms, smart reminders, home widgets, and daily automated execution."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  
+  # Icons & Fonts
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+
+  # Local Storage & Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.3
+  shared_preferences: ^2.2.3
+
+  # Alarms & Notifications
+  awesome_notifications: ^0.12.1
+
+  # Home Screen Widgets
+  home_widget: ^0.9.4
+
+  # AI & Networking
+  http: ^1.2.1
+
+  # Voice & Speech
+  speech_to_text: ^7.4.0
+
+  # Utilities & UUID
+  intl: ^0.20.3
+  uuid: ^4.4.0
+  permission_handler: ^11.3.1
+
+  # Visuals & Charts
+  fl_chart: ^0.68.0
+  percent_indicator: ^4.2.3
+
+  # Calendar Integration
+  device_calendar: ^4.3.2
+
+  # Export & Share
+  pdf: ^3.10.8
+  printing: ^5.13.2
+  share_plus: ^10.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.9
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sounds/
+    - assets/icons/
+    - assets/images/
