@@ -10,6 +10,10 @@
 
 ---
 
+## Where to start
+
+Paste a short schedule with two times and inspect the parsed entries. Test reminders on a physical Android device after reviewing notification and alarm permissions.
+
 ## 🚀 Core Value Proposition
 Paste2Plan bridges the gap between AI text output and real-world execution. Whenever you ask ChatGPT, Gemini, or Claude for a study schedule, workout routine, or deep work plan, Paste2Plan turns that plain text into:
 - ⏰ **Batch Exact Alarms** with customized tones (Focus chime, Gym horn, Sunrise melody).
